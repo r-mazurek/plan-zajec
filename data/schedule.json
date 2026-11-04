@@ -192,6 +192,18 @@
       "mandatory": true
     },
     {
+      "id": "idt-w",
+      "subject": "idt",
+      "kind": "lecture",
+      "day": 4,
+      "start": "16:00",
+      "end": "18:00",
+      "room": "1.15",
+      "teacher": "Michał Bojko, Lufthansa Systems, Poland",
+      "from": "2026-11-05",
+      "mandatory": true
+    },
+    {
       "id": "g3d-l",
       "subject": "g3d",
       "kind": "lab",
@@ -201,20 +213,29 @@
       "room": "A202",
       "teacher": "dr Piotr Arłukowicz, prof. UG",
       "mandatory": true
+    },
+
+    {
+      "id": "g3d-w",
+      "subject": "g3d",
+      "kind": "lecture",
+      "remote": true,
+      "day": 5,
+      "start": "18:00",
+      "end": "19:30",
+      "room": "Online",
+      "from": "2026-11-06",
+      "mandatory": false
     }
   ],
   "pending": [
     {
       "subject": "idt",
-      "note": "Lecture and lab, run by a company. Times not announced yet."
+      "note": "Lab, run by a company. Times not announced yet."
     },
     {
       "subject": "apb",
       "note": "Lecture and lab, run by a company. Times not announced yet."
-    },
-    {
-      "subject": "g3d",
-      "note": "Lecture time to be announced."
     }
   ]
 }

@@ -26,6 +26,8 @@ export interface Session {
   every?: 1 | 2;
   /** A date on which a biweekly session takes place. */
   anchor?: string;
+  /** First date of a session that starts later in the semester. */
+  from?: string;
   mandatory: boolean;
 }
 
@@ -121,6 +123,7 @@ export function dayOffReason(s: Schedule, date: string): string | null {
 }
 
 function runsOn(s: Schedule, session: Session, date: string): boolean {
+  if (session.from && date < session.from) return false;
   const swap = s.semester.swaps?.find((x) => x.date === date);
   const effective = swap ? swap.follows : weekday(date);
   if (effective !== session.day) return false;

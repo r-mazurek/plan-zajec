@@ -40,7 +40,7 @@ Tasks, reminders, links and settings live in D1. Favicons are fetched through th
 
 - `semester`: teaching period, exam session, `breaks`, `daysOff`, and `swaps` (days that follow another weekday's timetable).
 - `subjects`: `id`, `abbr` (shown in the narrow week view), `name`, `short`.
-- `sessions`: one per recurring class. `day` is 1 = Monday … 5 = Friday. Set `"every": 2` and an `anchor` date for every-other-week classes, `"remote": true` for online ones, and `"mandatory": false` to show a class striped.
+- `sessions`: one per recurring class. `day` is 1 = Monday … 5 = Friday. Set `"every": 2` and an `anchor` date for every-other-week classes, `"from"` for the first date of a class that starts later in the semester, `"remote": true` for online ones, and `"mandatory": false` to show a class striped.
 - `pending`: subjects whose times aren't known yet.
 
 For a one-off change (a cancelled class, a different room or time on one day), use **Change this class** in the app instead of editing the file.
