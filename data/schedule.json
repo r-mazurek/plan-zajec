@@ -153,7 +153,7 @@
       "end": "10:00",
       "room": "A202",
       "teacher": "dr inż. Agnieszka Rowińska-Schwarzweller",
-      "mandatory": true
+      "mandatory": false
     },
     {
       "id": "apoc-w",
@@ -164,7 +164,7 @@
       "end": "12:00",
       "room": "1.14",
       "teacher": "dr inż. Agnieszka Rowińska-Schwarzweller",
-      "mandatory": true
+      "mandatory": false
     },
     {
       "id": "apsi-l",
@@ -224,6 +224,7 @@
       "start": "18:00",
       "end": "19:30",
       "room": "Online",
+      "teacher": "dr Piotr Arłukowicz, prof. UG",
       "from": "2026-11-06",
       "mandatory": false
     }
