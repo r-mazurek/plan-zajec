@@ -43,13 +43,14 @@ describe("schedule", () => {
     expect(occurrences(s, "2026-10-19", "2026-10-25").length).toBe(11);
     expect(occurrences(s, "2026-10-12", "2026-10-18").length).toBe(11);
   });
-  it("starts the telemetry lecture on 5 Nov and the 3D graphics lecture on 6 Nov", () => {
+  it("starts the telemetry lecture on 5 Nov, 3D graphics on 6 Nov and CI/CD on 9 Nov", () => {
     const dates = (id: string) => occurrences(s, "2026-10-26", "2026-11-13").filter((o) => o.sessionId === id).map((o) => o.date);
     expect(dates("idt-w")).toEqual(["2026-11-05", "2026-11-12"]);
     expect(dates("g3d-w")).toEqual(["2026-11-06", "2026-11-13"]);
+    expect(dates("apb-l")).toEqual(["2026-11-09"]);
   });
   it("runs Monday classes on Thu 28 Jan and Wednesday classes on Fri 29 Jan", () => {
-    expect(occurrences(s, "2027-01-28", "2027-01-28").map((o) => o.sessionId)).toEqual(["pw-w", "wo-w"]);
+    expect(occurrences(s, "2027-01-28", "2027-01-28").map((o) => o.sessionId)).toEqual(["apb-l", "pw-w", "wo-w"]);
     expect(occurrences(s, "2027-01-29", "2027-01-29").map((o) => o.sessionId)).toEqual(["apoc-l", "apoc-w", "apsi-l"]);
   });
   it("uses rooms changed for every week, keeping the rest of the timetable", () => {

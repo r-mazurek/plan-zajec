@@ -75,6 +75,19 @@
   ],
   "sessions": [
     {
+      "id": "apb-l",
+      "subject": "apb",
+      "kind": "lab",
+      "remote": true,
+      "day": 1,
+      "start": "08:00",
+      "end": "09:30",
+      "room": "Online",
+      "teacher": "Sii",
+      "from": "2026-11-09",
+      "mandatory": true
+    },
+    {
       "id": "pw-w",
       "subject": "pw",
       "kind": "lecture",
@@ -233,10 +246,6 @@
     {
       "subject": "idt",
       "note": "Lab, run by a company. Times not announced yet."
-    },
-    {
-      "subject": "apb",
-      "note": "Lecture and lab, run by a company. Times not announced yet."
     }
   ]
 }
