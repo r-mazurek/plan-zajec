@@ -36,7 +36,7 @@ describe("schedule", () => {
     expect(occurrences(s, "2026-11-02", "2026-11-02")).toEqual([]);
     expect(occurrences(s, "2026-11-11", "2026-11-11")).toEqual([]);
     expect(occurrences(s, "2026-12-24", "2027-01-06")).toEqual([]);
-    expect(occurrences(s, "2027-01-07", "2027-01-07").length).toBe(3);
+    expect(occurrences(s, "2027-01-07", "2027-01-07").length).toBe(4);
     expect(dayNotes(s, "2026-11-09", "2026-11-13")).toEqual([{ date: "2026-11-11", label: "Independence Day" }]);
   });
   it("has 11 classes in a full week", () => {
@@ -48,6 +48,10 @@ describe("schedule", () => {
     expect(dates("idt-w")).toEqual(["2026-11-05", "2026-11-12"]);
     expect(dates("g3d-w")).toEqual(["2026-11-06", "2026-11-13"]);
     expect(dates("apb-l")).toEqual(["2026-11-09"]);
+  });
+  it("starts the telemetry lab on 3 Dec, alongside the concurrent programming lab", () => {
+    expect(occurrences(s, "2026-11-26", "2026-11-26").map((o) => o.sessionId)).not.toContain("idt-l");
+    expect(occurrences(s, "2026-12-03", "2026-12-03").map((o) => o.sessionId)).toEqual(["pw-l", "idt-l", "idt-w", "g3d-l"]);
   });
   it("runs Monday classes on Thu 28 Jan and Wednesday classes on Fri 29 Jan", () => {
     expect(occurrences(s, "2027-01-28", "2027-01-28").map((o) => o.sessionId)).toEqual(["apb-l", "pw-w", "wo-w"]);

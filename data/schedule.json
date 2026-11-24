@@ -205,6 +205,18 @@
       "mandatory": true
     },
     {
+      "id": "idt-l",
+      "subject": "idt",
+      "kind": "lab",
+      "day": 4,
+      "start": "14:15",
+      "end": "15:45",
+      "room": "A102",
+      "teacher": "Michał Bojko, Lufthansa Systems, Poland",
+      "from": "2026-12-03",
+      "mandatory": true
+    },
+    {
       "id": "idt-w",
       "subject": "idt",
       "kind": "lecture",
@@ -242,10 +254,5 @@
       "mandatory": false
     }
   ],
-  "pending": [
-    {
-      "subject": "idt",
-      "note": "Lab, run by a company. Times not announced yet."
-    }
-  ]
+  "pending": []
 }
