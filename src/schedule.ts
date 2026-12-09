@@ -28,6 +28,8 @@ export interface Session {
   anchor?: string;
   /** First date of a session that starts later in the semester. */
   from?: string;
+  /** Last date of a session that stops or changes during the semester (pair it with a `from` entry for the new time). */
+  until?: string;
   mandatory: boolean;
 }
 
@@ -124,6 +126,7 @@ export function dayOffReason(s: Schedule, date: string): string | null {
 
 function runsOn(s: Schedule, session: Session, date: string): boolean {
   if (session.from && date < session.from) return false;
+  if (session.until && date > session.until) return false;
   const swap = s.semester.swaps?.find((x) => x.date === date);
   const effective = swap ? swap.follows : weekday(date);
   if (effective !== session.day) return false;

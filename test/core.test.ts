@@ -53,6 +53,19 @@ describe("schedule", () => {
     expect(occurrences(s, "2026-11-26", "2026-11-26").map((o) => o.sessionId)).not.toContain("idt-l");
     expect(occurrences(s, "2026-12-03", "2026-12-03").map((o) => o.sessionId)).toEqual(["pw-l", "idt-l", "idt-w", "g3d-l"]);
   });
+  it("moves the concurrent programming lab to Tuesdays from 15 Dec", () => {
+    const pw = occurrences(s, "2026-12-07", "2026-12-20").filter((o) => o.sessionId === "pw-l").map((o) => [o.date, o.start, o.end]);
+    expect(pw).toEqual([["2026-12-10", "14:00", "16:00"], ["2026-12-15", "14:00", "16:00"]]);
+    expect(occurrences(s, "2026-12-15", "2026-12-15").map((o) => o.sessionId)).toEqual(["apsi-w", "ap-w", "ap-l", "pz-l", "pw-l"]);
+  });
+  it("starts the Thursday CI/CD lab on 10 Dec", () => {
+    const dates = occurrences(s, "2026-12-01", "2026-12-18").filter((o) => o.sessionId === "apb-l2").map((o) => o.date);
+    expect(dates).toEqual(["2026-12-10", "2026-12-17"]);
+  });
+  it("starts the image processing lab at 8:30 from 9 Dec", () => {
+    const apoc = occurrences(s, "2026-12-02", "2026-12-16").filter((o) => o.sessionId === "apoc-l").map((o) => [o.date, o.start]);
+    expect(apoc).toEqual([["2026-12-02", "08:00"], ["2026-12-09", "08:30"], ["2026-12-16", "08:30"]]);
+  });
   it("runs Monday classes on Thu 28 Jan and Wednesday classes on Fri 29 Jan", () => {
     expect(occurrences(s, "2027-01-28", "2027-01-28").map((o) => o.sessionId)).toEqual(["apb-l", "pw-w", "wo-w"]);
     expect(occurrences(s, "2027-01-29", "2027-01-29").map((o) => o.sessionId)).toEqual(["apoc-l", "apoc-w", "apsi-l"]);

@@ -156,6 +156,19 @@
       "teacher": "dr Mikołaj Czechlewski",
       "mandatory": false
     },
+    {
+      "id": "pw-l",
+      "subject": "pw",
+      "kind": "lab",
+      "day": 2,
+      "start": "14:00",
+      "end": "16:00",
+      "room": "3.04",
+      "group": "3",
+      "teacher": "dr Paweł Pączkowski",
+      "from": "2026-12-15",
+      "mandatory": true
+    },
 
     {
       "id": "apoc-l",
@@ -166,6 +179,19 @@
       "end": "10:00",
       "room": "A202",
       "teacher": "dr inż. Agnieszka Rowińska-Schwarzweller",
+      "until": "2026-12-08",
+      "mandatory": false
+    },
+    {
+      "id": "apoc-l",
+      "subject": "apoc",
+      "kind": "lab",
+      "day": 3,
+      "start": "08:30",
+      "end": "10:00",
+      "room": "A202",
+      "teacher": "dr inż. Agnieszka Rowińska-Schwarzweller",
+      "from": "2026-12-09",
       "mandatory": false
     },
     {
@@ -193,6 +219,19 @@
     },
 
     {
+      "id": "apb-l2",
+      "subject": "apb",
+      "kind": "lab",
+      "remote": true,
+      "day": 4,
+      "start": "08:15",
+      "end": "09:45",
+      "room": "Online",
+      "teacher": "Sii",
+      "from": "2026-12-10",
+      "mandatory": true
+    },
+    {
       "id": "pw-l",
       "subject": "pw",
       "kind": "lab",
@@ -202,6 +241,7 @@
       "room": "3.04",
       "group": "3",
       "teacher": "dr Paweł Pączkowski",
+      "until": "2026-12-10",
       "mandatory": true
     },
     {
