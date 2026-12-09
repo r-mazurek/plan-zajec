@@ -77,7 +77,7 @@
     {
       "id": "apb-l",
       "subject": "apb",
-      "kind": "lab",
+      "kind": "lecture",
       "remote": true,
       "day": 1,
       "start": "08:00",

@@ -62,6 +62,10 @@ describe("schedule", () => {
     const dates = occurrences(s, "2026-12-01", "2026-12-18").filter((o) => o.sessionId === "apb-l2").map((o) => o.date);
     expect(dates).toEqual(["2026-12-10", "2026-12-17"]);
   });
+  it("runs the Monday CI/CD class as a lecture and the Thursday one as a lab", () => {
+    const kinds = occurrences(s, "2026-12-14", "2026-12-17").filter((o) => o.subject === "apb").map((o) => [o.sessionId, o.kind]);
+    expect(kinds).toEqual([["apb-l", "lecture"], ["apb-l2", "lab"]]);
+  });
   it("starts the image processing lab at 8:30 from 9 Dec", () => {
     const apoc = occurrences(s, "2026-12-02", "2026-12-16").filter((o) => o.sessionId === "apoc-l").map((o) => [o.date, o.start]);
     expect(apoc).toEqual([["2026-12-02", "08:00"], ["2026-12-09", "08:30"], ["2026-12-16", "08:30"]]);
